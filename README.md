@@ -16,8 +16,8 @@
 ### Estatísticas
 
 <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=BrunoSaintClair&show_icons=true&theme=dark&hide_border=true&hide_rank=true&count_private=true&locale=pt-br" alt="Estatísticas do GitHub" height="160"/>
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=BrunoSaintClair&layout=compact&theme=dark&hide_border=true&locale=pt-br" alt="Linguagens mais usadas" height="160"/>
+  <img src="https://github-stats-extended.vercel.app/api?username=BrunoSaintClair&show_icons=true&theme=dark&hide_border=true&hide_rank=true&locale=pt-br" alt="Estatísticas do GitHub" height="160"/>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=BrunoSaintClair&layout=compact&theme=dark&hide_border=true&locale=pt-br" alt="Linguagens mais usadas" height="160"/>
 </p>
 
 ### Contato
